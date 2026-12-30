@@ -1,5 +1,4 @@
 # Java-Programming-Projects
-# Java Programming Projects
  
 **The problem:** a program that forgets everything when it closes, or that cannot be extended without being rewritten, is not much use. These projects solve three everyday programming problems in Java: managing files, keeping data between runs, and organizing code so new features fit in easily.
  
